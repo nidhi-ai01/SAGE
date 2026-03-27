@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SAGE_AI Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+<nav class="dashboard-nav">
+  <div class="logo">SAGE_AI</div>
+  <div>
+    <span id="navUser"></span>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<section class="dashboard-content">
+
+  <h1>Welcome, <span id="user"></span></h1>
+
+  <div class="subject-card" onclick="goToSubjectCreation()">
+    <h3>+ Create Subject Portal</h3>
+    <p>Build your isolated intelligence container</p>
+  </div>
+
+</section>
+
+<script>
+  const name = localStorage.getItem("userName");
+
+  if(name){
+    document.getElementById("user").innerText = name;
+    document.getElementById("navUser").innerText = name;
+  } else {
+    window.location.href = "login.html";
+  }
+
+  function logout(){
+    localStorage.clear();
+    window.location.href = "login.html";
+  }
+
+  function goToSubjectCreation(){
+    window.location.href = "subject.html";
+  }
+</script>
+

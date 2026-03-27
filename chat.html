@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAGE_AI Chat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>SAGE_AI</h2>
+        <h3 id="portalName">Subject Portal</h3>
+    </header>
+
+    <div class="chat-box" id="chatBox"></div>
+
+    <div class="input-area">
+        <input id="userInput" type="text" placeholder="Ask your question..." />
+        <button id="sendBtn">Send</button>
+    </div>
+
+</div>
+
+
+<script src="js/chat.js"></script>
+
+<script>
+    window.onload = function () {
+    
+        const subject = localStorage.getItem("subject");
+    
+        console.log("Loaded subject:", subject); // DEBUG
+    
+        if (!subject) {
+            document.getElementById("portalName").innerText = "No Subject Selected";
+            return;
+        }
+    
+        document.getElementById("portalName").innerText =
+            subject.charAt(0).toUpperCase() + subject.slice(1) + " Portal";
+    };
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Subject - SAGE_AI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+<nav class="dashboard-nav">
+  <div class="logo">SAGE_AI</div>
+  <button class="logout-btn" onclick="goBack()">Back</button>
+</nav>
+
+<section class="dashboard-content">
+
+  <h1>Create Your Subject Portal</h1>
+
+  <div class="create-box">
+    <input type="text" id="subjectName" placeholder="Enter Subject Name">
+    <button class="blob-btn" onclick="createSubject()">Create Portal</button>
+    <button onclick="selectSubject('c')">C Language</button>
+    <button onclick="selectSubject('python')">Python</button>
+  </div>
+
+  <div id="subjectList" class="subject-grid"></div>
+
+</section>
+<script>
+  function selectSubject(subject){
+      console.log("Selected:", subject); // DEBUG
+      localStorage.setItem("subject", subject);
+      window.location.href = "chat.html";
+  }
+  </script>
+
+<script src="js/subject.js"></script>
+</body>
+</html>
+

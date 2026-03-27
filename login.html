@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SAGE_AI Authentication</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-body">
+
+<div class="auth-wrapper">
+
+  <div class="auth-slider" id="authSlider">
+
+    <!-- LOGIN FORM -->
+    <div class="auth-form">
+      <h2>Welcome Back</h2>
+      <p class="auth-sub">Login to continue learning</p>
+
+      <input type="email" placeholder="Email">
+      
+      <div class="password-field">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <span onclick="toggleLoginPassword()">👁</span>
+      </div>
+      <button class="blob-btn auth-btn" onclick="handleLogin()">Login</button>
+
+
+      <p class="switch-auth">
+        Don't have an account?
+        <span onclick="slideToSignup()">Sign Up</span>
+      </p>
+    </div>
+
+
+    <!-- SIGNUP FORM -->
+    <div class="auth-form">
+      <h2>Create Account</h2>
+      <p class="auth-sub">Join SAGE_AI Intelligence</p>
+
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+
+      <div class="password-field">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <span onclick="toggleSignupPassword()">👁</span>
+      </div>
+
+      <button class="blob-btn auth-btn" onclick="handleSignup()">Sign Up</button>
+
+
+      <p class="switch-auth">
+        Already have an account?
+        <span onclick="slideToLogin()">Login</span>
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="auth-blob"></div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
+
+
